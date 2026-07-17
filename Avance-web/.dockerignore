@@ -1,0 +1,6 @@
+.git
+.github
+data/db.json
+data/db.json.tmp
+*.log
+RutasdelSol-Producto-Final.zip

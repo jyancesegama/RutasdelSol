@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rutas del Sol Perú: destinos, reservas, pagos y experiencias turísticas dentro del Perú.">
+  <meta name="theme-color" content="#0b3b60">
+  <title>Rutas del Sol Perú</title>
+  <link rel="icon" href="/assets/images/logo10.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span>Atención: Lun–Sáb, 8:00–20:00</span>
+        <div class="topbar-links">
+          <a href="tel:+51999888777">+51 999 888 777</a>
+          <a href="mailto:contacto@rutasdelsol.pe">contacto@rutasdelsol.pe</a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="#/" aria-label="Rutas del Sol Perú - Inicio">
+        <span class="brand-mark" aria-hidden="true">☀</span>
+        <span>
+          <strong>Rutas del Sol</strong>
+          <small>Perú</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+
+      <div class="nav-menu" id="mainNav">
+        <a data-nav href="#/">Inicio</a>
+        <a data-nav href="#/destinations">Destinos</a>
+        <a data-nav href="#/promotions">Promociones</a>
+        <a data-nav href="#/club-sol">Club Sol</a>
+        <a data-nav href="#/about">Nosotros</a>
+        <a data-nav href="#/contact">Contacto</a>
+        <div class="nav-actions" id="authNav"></div>
+        <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="Cambiar tema">◐</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <section class="loading-page">
+      <div class="spinner"></div>
+      <p>Cargando experiencia…</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#/">
+          <span class="brand-mark" aria-hidden="true">☀</span>
+          <span><strong>Rutas del Sol</strong><small>Perú</small></span>
+        </a>
+        <p>Experiencias turísticas organizadas, seguras y memorables dentro del Perú.</p>
+      </div>
+      <div>
+        <h3>Explora</h3>
+        <a href="#/destinations">Destinos</a>
+        <a href="#/promotions">Promociones</a>
+        <a href="#/about">Nuestra empresa</a>
+      </div>
+      <div>
+        <h3>Soporte</h3>
+        <a href="#/contact">Centro de ayuda</a>
+        <a href="#/account">Mis viajes</a>
+        <a href="#/club-sol">Club Sol</a>
+        <a href="mailto:contacto@rutasdelsol.pe">Correo</a>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p>Av. Javier Prado 2450, Lima</p>
+        <p>+51 999 888 777</p>
+        <p>contacto@rutasdelsol.pe</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> Rutas del Sol Perú S.A.C.</span>
+      <span>Proyecto académico · Herramientas de Desarrollo UTP</span>
+    </div>
+  </footer>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 id="modalTitle">Detalle</h2>
+        <button class="icon-button" id="modalClose" type="button" aria-label="Cerrar">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/js/app.js" defer></script>
+</body>
+</html>

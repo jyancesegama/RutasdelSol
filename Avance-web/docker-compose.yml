@@ -1,0 +1,18 @@
+services:
+  web:
+    build: .
+    container_name: rutas-del-sol
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOST: 0.0.0.0
+      TOKEN_SECRET: change-this-secret-before-deploying
+      DATA_FILE: /app/data/db.json
+    volumes:
+      - rutas_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  rutas_data:

@@ -1,0 +1,16 @@
+{
+  "name": "Rutas del Sol Perú",
+  "short_name": "Rutas del Sol",
+  "description": "Plataforma turística para explorar destinos y gestionar reservas.",
+  "start_url": "/#/",
+  "display": "standalone",
+  "background_color": "#f5f8fb",
+  "theme_color": "#0b3b60",
+  "icons": [
+    {
+      "src": "/assets/images/logo10.png",
+      "sizes": "900x576",
+      "type": "image/png"
+    }
+  ]
+}
